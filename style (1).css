@@ -1,0 +1,39 @@
+* {
+    box-sizing: border-box;
+}
+.gallery img {
+    width: 100%;
+    max-width: 350px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: rgba(240, 198, 159, 0);
+}
+.header{
+
+    text-align: center;
+    text-transform: uppercase;
+    padding: 32px;
+    background-color: rgb(106, 27, 27);
+    color: aliceblue;
+    border-bottom: 4px solid rgba(115, 91, 38, 0.195);
+}
+.gallery{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-self: center;
+    align-items: center;
+    padding: 20px 10px;
+    max-width: 1400px;
+    margin: 0 auto;
+    gap: 100px;
+}
+
+.foot{
+    
+}
